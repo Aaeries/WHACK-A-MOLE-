@@ -1,0 +1,971 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="CASE FILE #02: Operation Insider Whack-A-Mole — Cybercrime Investigation Portal | USIU" />
+  <title>CASE FILE #02 | Operation Insider Whack-A-Mole — USIU Cyber Investigation</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-brand">
+    <div class="logo">USIU</div>
+    <div>
+      <span>Operation Insider Whack-A-Mole</span>
+      <small>CASE FILE #02 · CYBER INVESTIGATION</small>
+    </div>
+  </div>
+  <nav class="top-nav" id="topNav">
+    <a href="#home">Home</a>
+    <a href="#briefing">Briefing</a>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#timeline">Timeline</a>
+    <a href="#phase1">Phase 1</a>
+    <a href="#phase2">Phase 2</a>
+    <a href="#phase3">Phase 3</a>
+    <a href="#phase4">Phase 4</a>
+    <a href="#phase5">Phase 5</a>
+    <a href="#final-report">Report</a>
+    <a href="#assessment">Assessment</a>
+    <a href="#casefile">Case File</a>
+    <a href="#audit">Audit</a>
+  </nav>
+  <div class="header-right">
+    <span class="badge-threat">THREAT: HIGH</span>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<nav class="mobile-nav" id="mobileNav">
+  <a href="#home">Home</a>
+  <a href="#briefing">Briefing</a>
+  <a href="#workflow">Workflow</a>
+  <a href="#dashboard">Dashboard</a>
+  <a href="#timeline">Timeline</a>
+  <a href="#phase1">Phase 1</a>
+  <a href="#phase2">Phase 2</a>
+  <a href="#phase3">Phase 3</a>
+  <a href="#phase4">Phase 4</a>
+  <a href="#phase5">Phase 5</a>
+  <a href="#final-report">Final Report</a>
+  <a href="#assessment">Assessment</a>
+  <a href="#casefile">Case File</a>
+  <a href="#audit">Audit</a>
+</nav>
+
+<main class="main">
+
+    <section id="home" class="hero">
+    <div class="hero-content">
+      <div class="hero-tag">University Security Investigation Unit</div>
+      <h1>Operation Insider<br><em>Whack-A-Mole</em></h1>
+      <p class="hero-sub">CASE FILE #02 — Physical Security, Personnel Security, and Digital Forensics Investigation. Content sourced from the complete Security Investigation Report. High-priority insider threat involving unauthorized facility access and confidential data exfiltration.</p>
+      <div class="hero-meta">
+        <div class="meta-chip"><strong>Case ID</strong><span>CASE FILE #02</span></div>
+        <div class="meta-chip"><strong>Detected</strong><span>June 25, 2026 · 8:45 AM</span></div>
+        <div class="meta-chip"><strong>Legal Hold</strong><span>ACTIVE</span></div>
+      </div>
+      <div class="hero-cta">
+        <a href="#briefing" class="btn btn-primary">▶ Access Briefing</a>
+        <a href="#dashboard" class="btn btn-cyan">◈ Dashboard</a>
+        <a href="#phase1" class="btn btn-pink">⚠ Phase Analysis</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <svg class="theme-illustration hero-soc" viewBox="0 0 640 480" xmlns="http://www.w3.org/2000/svg" aria-label="Cybercrime Investigation SOC">
+        <defs>
+          <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#0a0a12"/>
+            <stop offset="100%" stop-color="#12121f"/>
+          </linearGradient>
+          <filter id="neonGlow"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        </defs>
+        <rect width="640" height="480" fill="url(#heroBg)"/>
+        <g opacity="0.15" stroke="#00ff88" stroke-width="0.5">
+          <line x1="0" y1="40" x2="640" y2="40"/><line x1="0" y1="120" x2="640" y2="120"/>
+          <line x1="0" y1="200" x2="640" y2="200"/><line x1="0" y1="280" x2="640" y2="280"/>
+          <line x1="80" y1="0" x2="80" y2="480"/><line x1="200" y1="0" x2="200" y2="480"/>
+          <line x1="320" y1="0" x2="320" y2="480"/><line x1="440" y1="0" x2="440" y2="480"/>
+        </g>
+        <rect x="40" y="60" width="280" height="180" fill="#050508" stroke="#00ff88" stroke-width="2" filter="url(#neonGlow)"/>
+        <rect x="48" y="68" width="264" height="20" fill="#0d0d18"/>
+        <circle cx="58" cy="78" r="4" fill="#ff3333"/><circle cx="72" cy="78" r="4" fill="#ffaa00"/><circle cx="86" cy="78" r="4" fill="#00ff88"/>
+        <text x="100" y="82" fill="#6b7280" font-family="monospace" font-size="10">soc_monitor.exe — LIVE</text>
+        <text x="58" y="110" fill="#00ff88" font-family="monospace" font-size="11">&gt; ALERT: INSIDER THREAT DETECTED</text>
+        <text x="58" y="128" fill="#00e5ff" font-family="monospace" font-size="10">&gt; CASE FILE #02 — ACTIVE</text>
+        <text x="58" y="146" fill="#c8d0e0" font-family="monospace" font-size="10">&gt; Threat Level: </text><text x="168" y="146" fill="#ff3333" font-family="monospace" font-size="10">HIGH</text>
+        <text x="58" y="164" fill="#c8d0e0" font-family="monospace" font-size="10">&gt; Facilities: 5 compromised</text>
+        <text x="58" y="182" fill="#c8d0e0" font-family="monospace" font-size="10">&gt; USB Events: 6 confirmed</text>
+        <text x="58" y="210" fill="#ff2d95" font-family="monospace" font-size="10">&gt; Legal Hold: ACTIVE_</text>
+        <rect x="340" y="60" width="260" height="180" fill="#050508" stroke="#00e5ff" stroke-width="2"/>
+        <rect x="348" y="68" width="244" height="20" fill="#0d0d18"/>
+        <text x="358" y="82" fill="#6b7280" font-family="monospace" font-size="10">network_topology.sys</text>
+        <circle cx="470" cy="150" r="28" fill="none" stroke="#00ff88" stroke-width="1.5"/>
+        <circle cx="470" cy="150" r="8" fill="#00ff88" opacity="0.6"/>
+        <circle cx="400" cy="120" r="6" fill="#00e5ff"/><line x1="406" y1="123" x2="442" y2="140" stroke="#00e5ff" stroke-width="1" opacity="0.5"/>
+        <circle cx="540" cy="120" r="6" fill="#ff2d95"/><line x1="534" y1="123" x2="498" y2="140" stroke="#ff2d95" stroke-width="1" opacity="0.5"/>
+        <circle cx="400" cy="190" r="6" fill="#ff3333"/><line x1="406" y1="187" x2="442" y2="160" stroke="#ff3333" stroke-width="1" opacity="0.5"/>
+        <circle cx="540" cy="190" r="6" fill="#ffaa00"/><line x1="534" y1="187" x2="498" y2="160" stroke="#ffaa00" stroke-width="1" opacity="0.5"/>
+        <rect x="40" y="270" width="560" height="160" fill="#050508" stroke="#ff2d95" stroke-width="2"/>
+        <rect x="48" y="278" width="544" height="20" fill="#0d0d18"/>
+        <text x="58" y="292" fill="#6b7280" font-family="monospace" font-size="10">incident_timeline.log — T-14 to T-0</text>
+        <rect x="70" y="310" width="80" height="8" fill="#ff2d95" opacity="0.8"/><text x="70" y="335" fill="#ff2d95" font-family="monospace" font-size="9">RESIGN</text>
+        <rect x="170" y="310" width="80" height="8" fill="#ffaa00" opacity="0.8"/><text x="170" y="335" fill="#ffaa00" font-family="monospace" font-size="9">ACCESS</text>
+        <rect x="270" y="310" width="80" height="8" fill="#ff3333" opacity="0.8"/><text x="270" y="335" fill="#ff3333" font-family="monospace" font-size="9">BREACH</text>
+        <rect x="370" y="310" width="80" height="8" fill="#00e5ff" opacity="0.8"/><text x="370" y="335" fill="#00e5ff" font-family="monospace" font-size="9">THEFT</text>
+        <rect x="470" y="310" width="80" height="8" fill="#00ff88" opacity="0.8"/><text x="470" y="335" fill="#00ff88" font-family="monospace" font-size="9">ALERT</text>
+        <polygon points="150,308 158,316 150,324" fill="#6b7280"/><polygon points="250,308 258,316 250,324" fill="#6b7280"/>
+        <polygon points="350,308 358,316 350,324" fill="#6b7280"/><polygon points="450,308 458,316 450,324" fill="#6b7280"/>
+        <text x="70" y="375" fill="#c8d0e0" font-family="monospace" font-size="10">◈ Physical · Personnel · Digital Forensics</text>
+        <text x="70" y="395" fill="#00ff88" font-family="monospace" font-size="10">◈ Investigation Status: ONGOING</text>
+      </svg>
+      <div class="scan-beam"></div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+    <section id="briefing" class="section" data-section-id="SEC-01">
+    <div class="section-header fade-in">
+      <div class="section-tag">Part I · Security Investigation Briefing</div>
+      <h2>Security Investigation Briefing</h2>
+      <p>Source: <strong style="color:var(--neon-cyan)">CASE_FILE_02_Operation_Insider_Whack-A-Mole_Security_Investigation_Report_COMPLETE.docx</strong></p>
+    </div>
+    <p class="fade-in" style="font-size:0.82rem;margin-bottom:1.5rem;max-width:800px">This briefing summarizes a high-priority insider threat investigation designated Operation Insider Whack-A-Mole. On June 25, 2026, at 8:45 AM, the University Security Management Office issued a Security Incident Alert following discovery of unauthorized access to restricted facilities, confidential data exfiltration via removable media, and evidence of log tampering.</p>
+    <div class="monitor fade-in">
+      <div class="monitor-bar"><span class="monitor-dot r"></span><span class="monitor-dot y"></span><span class="monitor-dot g"></span>&nbsp; incident_briefing.exe — ACCESS GRANTED</div>
+      <div class="monitor-body">
+    <div class="subsection-title">Incident Summary</div>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Attribute</th><th>Details</th></tr></thead>
+      <tbody>
+        <tr><td>Case ID</td><td>CASE FILE #02 — Operation Insider Whack-A-Mole</td></tr>
+        <tr><td>Time Detected</td><td>8:45 AM, June 25, 2026</td></tr>
+        <tr><td>Threat Level</td><td class="sev-critical">HIGH</td></tr>
+        <tr><td>Investigation Status</td><td>Ongoing — Forensic analysis in progress</td></tr>
+        <tr><td>Person of Interest</td><td>Recently resigned employee (identity withheld pending legal review)</td></tr>
+        <tr><td>Affected Areas</td><td>Research &amp; Innovation Center; Registrar's Office; Data Center; HR Office; Faculty Records Repository</td></tr>
+      </tbody>
+    </table></div>
+    <div class="stat-grid">
+      <div class="stat-card danger"><div class="stat-value">HIGH</div><div class="stat-label">Threat Level</div></div>
+      <div class="stat-card danger"><div class="stat-value">5</div><div class="stat-label">Affected Facilities</div></div>
+      <div class="stat-card warn"><div class="stat-value">14</div><div class="stat-label">Days Access Active Post-Resignation</div></div>
+      <div class="stat-card danger"><div class="stat-value">2,400+</div><div class="stat-label">Records Potentially Exposed</div></div>
+      <div class="stat-card info"><div class="stat-value">6</div><div class="stat-label">USB Exfiltration Events</div></div>
+      <div class="stat-card ok"><div class="stat-value">47</div><div class="stat-label">Deleted Artifacts Recovered</div></div>
+    </div>
+    <div class="subsection-title">Key Findings at a Glance</div>
+    <div class="card danger fade-in"><ul>
+      <li>Unauthorized after-hours physical access to restricted server room at 11:37 PM via tailgating</li>
+      <li>CCTV blind spots exploited; incomplete visitor documentation</li>
+      <li>Confidential files copied to personal USB storage device</li>
+      <li>Employee access privileges, physical badges, and admin rights remained active two weeks after resignation</li>
+      <li>Deleted documents, browser history, and system log files recovered during forensic examination</li>
+      <li>Security policies not reviewed in three years; no recent vulnerability assessments or audits</li>
+    </ul></div>
+    <div class="subsection-title">Investigation Objectives</div>
+    <div class="card ok fade-in"><ul>
+      <li>Reconstruct the complete incident timeline from unauthorized access through data leakage</li>
+      <li>Identify physical security, personnel security, and management control failures</li>
+      <li>Conduct digital forensic analysis and preserve admissible evidence</li>
+      <li>Assess operational, financial, reputational, legal, and privacy impacts</li>
+      <li>Recommend actionable security improvements aligned with university governance</li>
+    </ul></div>
+    <div class="alert-banner fade-in">⚠ <strong>PERSON OF INTEREST:</strong> Recently resigned employee — identity withheld pending legal review. Legal hold ACTIVE.</div>
+      </div>
+    </div>
+  </section>
+
+    <section id="workflow" class="section">
+    <div class="section-header fade-in">
+      <div class="section-tag">System Process · Investigation Workflow</div>
+      <h2>Investigation Workflow &amp; System Processes</h2>
+      <p>End-to-end investigation process from incident detection through forensic analysis and reporting.</p>
+    </div>
+    <div class="workflow fade-in">
+      <div class="workflow-step" data-step="1"><div class="step-num">STEP 01</div><div class="step-title">Alert Detection</div><div class="step-desc">8:45 AM · Routine audit anomaly</div></div>
+      <div class="workflow-arrow">→</div>
+      <div class="workflow-step" data-step="2"><div class="step-num">STEP 02</div><div class="step-title">Incident Triage</div><div class="step-desc">Threat level: HIGH</div></div>
+      <div class="workflow-arrow">→</div>
+      <div class="workflow-step" data-step="3"><div class="step-num">STEP 03</div><div class="step-title">Evidence Seizure</div><div class="step-desc">Workstation · CCTV · Logs</div></div>
+      <div class="workflow-arrow">→</div>
+      <div class="workflow-step" data-step="4"><div class="step-num">STEP 04</div><div class="step-title">Forensic Imaging</div><div class="step-desc">Write-blocker · SHA-256</div></div>
+      <div class="workflow-arrow">→</div>
+      <div class="workflow-step" data-step="5"><div class="step-num">STEP 05</div><div class="step-title">Phase Analysis</div><div class="step-desc">Physical · Personnel · Mgmt</div></div>
+      <div class="workflow-arrow">→</div>
+      <div class="workflow-step" data-step="6"><div class="step-num">STEP 06</div><div class="step-title">Report &amp; Remediation</div><div class="step-desc">Leadership briefing</div></div>
+    </div>
+    <div class="subsection-title fade-in">Failed Offboarding Workflow (Root Cause)</div>
+    <div class="workflow fade-in">
+      <div class="workflow-step"><div class="step-title">Resignation</div><div class="step-desc">HR receives notice</div></div>
+      <div class="workflow-arrow">→</div>
+      <div class="workflow-step fail"><div class="step-title">IT Not Notified</div><div class="step-desc">BREAKDOWN</div></div>
+      <div class="workflow-arrow">→</div>
+      <div class="workflow-step fail"><div class="step-title">Access Active 14 Days</div><div class="step-desc">Badge · Admin · USB</div></div>
+      <div class="workflow-arrow">→</div>
+      <div class="workflow-step fail"><div class="step-title">Data Exfiltration</div><div class="step-desc">5 facilities compromised</div></div>
+    </div>
+  </section>
+
+    <div class="section-divider"></div>
+  <section id="dashboard" class="section" data-section-id="SEC-DASH">
+    <div class="section-header fade-in">
+      <div class="section-tag">Deliverable · Incident Investigation Dashboard</div>
+      <h2>Incident Investigation Dashboard</h2>
+      <p>Live investigation metrics — <span id="liveClock" style="color:var(--neon-green)"></span></p>
+    </div>
+    <div class="monitor pink fade-in">
+      <div class="monitor-bar"><span class="monitor-dot r"></span><span class="monitor-dot y"></span><span class="monitor-dot g"></span>&nbsp; soc_dashboard.sys — DATA STREAM ACTIVE</div>
+      <div class="monitor-body">
+    <div class="table-wrap"><table>
+      <thead><tr><th>Metric</th><th>Value</th><th>Status</th></tr></thead>
+      <tbody>
+        <tr><td>Threat Level</td><td>HIGH</td><td class="status-active">● Active</td></tr>
+        <tr><td>Affected Facilities</td><td>5</td><td class="status-ok">● Contained</td></tr>
+        <tr><td>Records Exposed</td><td>2,400+ (preliminary)</td><td class="status-active">● Under quantification</td></tr>
+        <tr><td>Days Access Post-Resignation</td><td>14</td><td class="status-active">● Policy failure</td></tr>
+        <tr><td>USB Exfiltration Events</td><td>6</td><td class="status-ok">● Forensically confirmed</td></tr>
+        <tr><td>Deleted Artifacts Recovered</td><td>47 documents + logs</td><td class="status-ok">● Preserved</td></tr>
+        <tr><td>Offboarding Checklist</td><td>Not completed</td><td class="status-active">● HR failure</td></tr>
+        <tr><td>Policy Last Reviewed</td><td>3+ years ago</td><td class="status-active">● Remediation required</td></tr>
+      </tbody>
+    </table></div>
+    <div class="dash-bars fade-in" style="margin-top:1.5rem">
+      <div class="subsection-title">Investigation Progress</div>
+      <div class="dash-bar"><span class="dash-bar-label">Physical Security Review</span><div class="dash-bar-track"><div class="dash-bar-fill" data-width="100%" style="background:var(--neon-green)"></div></div><span class="dash-bar-val">100%</span></div>
+      <div class="dash-bar"><span class="dash-bar-label">Personnel Security Review</span><div class="dash-bar-track"><div class="dash-bar-fill" data-width="100%" style="background:var(--neon-green)"></div></div><span class="dash-bar-val">100%</span></div>
+      <div class="dash-bar"><span class="dash-bar-label">Digital Forensics Analysis</span><div class="dash-bar-track"><div class="dash-bar-fill" data-width="75%" style="background:var(--neon-cyan)"></div></div><span class="dash-bar-val">75%</span></div>
+      <div class="dash-bar"><span class="dash-bar-label">Legal / Compliance Review</span><div class="dash-bar-track"><div class="dash-bar-fill" data-width="40%" style="background:var(--neon-amber)"></div></div><span class="dash-bar-val">40%</span></div>
+      <div class="dash-bar"><span class="dash-bar-label">Remediation Implementation</span><div class="dash-bar-track"><div class="dash-bar-fill" data-width="10%" style="background:var(--neon-red)"></div></div><span class="dash-bar-val">10%</span></div>
+    </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+    <section id="timeline" class="section">
+    <div class="section-header fade-in">
+      <div class="section-tag">Final Task 01 · Incident Timeline</div>
+      <h2>Incident Timeline Reconstruction</h2>
+      <p><strong style="color:var(--neon-green)">T-0</strong> = Detection day (June 25, 2026). <strong style="color:var(--neon-cyan)">T-14</strong> = 14 days before detection.</p>
+    </div>
+    <div class="attack-flow fade-in" style="margin-bottom:2rem">
+      <div class="flow-step"><span class="flow-label resign">RESIGN</span><span class="flow-text">Employee submits resignation — offboarding NOT triggered</span></div>
+      <div class="flow-arrow">▼</div>
+      <div class="flow-step"><span class="flow-label access">ACCESS</span><span class="flow-text">Badge, accounts &amp; admin rights remain active 14 days</span></div>
+      <div class="flow-arrow">▼</div>
+      <div class="flow-step"><span class="flow-label breach">BREACH</span><span class="flow-text">Tailgating into Data Center server room — 11:37 PM</span></div>
+      <div class="flow-arrow">▼</div>
+      <div class="flow-step"><span class="flow-label theft">THEFT</span><span class="flow-text">Confidential files copied to personal USB — 5 facilities</span></div>
+      <div class="flow-arrow">▼</div>
+      <div class="flow-step"><span class="flow-label cover">COVER</span><span class="flow-text">Audit logs, browser history &amp; documents deleted</span></div>
+      <div class="flow-arrow">▼</div>
+      <div class="flow-step"><span class="flow-label alert">ALERT</span><span class="flow-text">Anomaly detected — 8:45 AM June 25, 2026</span></div>
+    </div>
+    <div class="timeline-filters fade-in">
+      <button class="filter-btn active" data-filter="all">ALL</button>
+      <button class="filter-btn" data-filter="Personnel">PERSONNEL</button>
+      <button class="filter-btn" data-filter="Physical">PHYSICAL</button>
+      <button class="filter-btn" data-filter="Digital">DIGITAL</button>
+      <button class="filter-btn" data-filter="Forensics">FORENSICS</button>
+    </div>
+    <div class="table-wrap fade-in"><table>
+      <thead><tr><th>When</th><th>Event</th><th>Phase</th><th>Evidence</th></tr></thead>
+      <tbody>
+        <tr class="timeline-row" data-phase="Personnel"><td class="td-when">T-14 days</td><td>Employee submits resignation to HR</td><td class="td-phase">Personnel</td><td>HR records</td></tr>
+        <tr class="timeline-row" data-phase="Personnel"><td class="td-when">T-14 days</td><td class="td-fail">FAILURE: IT not notified; access not deactivated</td><td class="td-phase">Personnel</td><td>Incomplete checklist</td></tr>
+        <tr class="timeline-row" data-phase="Physical"><td class="td-when">T-12 days</td><td>First after-hours entry — Research Center</td><td class="td-phase">Physical</td><td>Access control logs</td></tr>
+        <tr class="timeline-row" data-phase="Digital"><td class="td-when">T-10 days</td><td>Personal USB connected to workstation</td><td class="td-phase">Digital</td><td>USBSTOR registry</td></tr>
+        <tr class="timeline-row" data-phase="Digital"><td class="td-when">T-9 days</td><td>Registrar records copied</td><td class="td-phase">Digital</td><td>File access audit</td></tr>
+        <tr class="timeline-row" data-phase="Digital"><td class="td-when">T-7 days</td><td>Faculty Records bulk transfer</td><td class="td-phase">Digital/Physical</td><td>Event logs</td></tr>
+        <tr class="timeline-row" data-phase="Physical"><td class="td-when">T-3 days</td><td>Tailgating — unauthorized floor access</td><td class="td-phase">Physical</td><td>CCTV footage</td></tr>
+        <tr class="timeline-row" data-phase="Physical"><td class="td-when">T-1 day, 11:37 PM</td><td>Tailgating into Data Center server room</td><td class="td-phase">Physical</td><td>CCTV, access logs</td></tr>
+        <tr class="timeline-row" data-phase="Digital"><td class="td-when">T-1 day, 11:15 PM–1:40 AM</td><td>Mass file reads; USB exfiltration</td><td class="td-phase">Digital</td><td>Event ID 4663</td></tr>
+        <tr class="timeline-row" data-phase="Digital"><td class="td-when">T-1 day, ~2:00 AM</td><td>Logs and documents deleted</td><td class="td-phase">Digital</td><td>Forensic recovery</td></tr>
+        <tr class="timeline-row" data-phase="Personnel"><td class="td-when">T-0, 8:45 AM</td><td>Security Incident Alert issued</td><td class="td-phase">Detection</td><td>SMO alert</td></tr>
+        <tr class="timeline-row" data-phase="Forensics"><td class="td-when">T-0, 9:30 AM</td><td>Workstation seized; forensic imaging begins</td><td class="td-phase">Forensics</td><td>Case file</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+    <section id="phase1" class="section">
+    <div class="phase-banner fade-in"><div class="phase-label">PHASE 1</div><div><h3>Physical Security Breach Analysis</h3><p>Chapter 3 — Physical Security and Implementing Information Security</p></div></div>
+    <div class="evidence-panel fade-in">
+      <div>
+        <svg class="theme-illustration cctv-feed" viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg" aria-label="CCTV Tailgating Evidence">
+          <defs>
+            <linearGradient id="cctvVignette" x1="50%" y1="50%" x2="50%" y2="100%">
+              <stop offset="40%" stop-color="transparent"/>
+              <stop offset="100%" stop-color="rgba(0,0,0,0.65)"/>
+            </linearGradient>
+            <linearGradient id="cctvTint" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="rgba(0,255,136,0.06)"/>
+              <stop offset="100%" stop-color="rgba(0,229,255,0.04)"/>
+            </linearGradient>
+            <pattern id="cctvScan" width="4" height="4" patternUnits="userSpaceOnUse">
+              <line x1="0" y1="0" x2="4" y2="0" stroke="rgba(0,255,136,0.04)" stroke-width="1"/>
+            </pattern>
+            <filter id="cctvNoise"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope="0.04"/></feComponentTransfer></filter>
+            <marker id="arrowRed" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#ff3333"/></marker>
+          </defs>
+
+                    <rect width="480" height="300" fill="#020204"/>
+          <rect x="6" y="6" width="468" height="288" fill="none" stroke="#00ff88" stroke-width="2"/>
+          <rect x="10" y="10" width="460" height="280" fill="none" stroke="rgba(0,255,136,0.25)" stroke-width="1"/>
+
+                    <rect x="16" y="16" width="110" height="24" fill="rgba(0,255,136,0.08)" stroke="#00ff88" stroke-width="1"/>
+          <circle cx="30" cy="28" r="5" fill="#ff3333"><animate attributeName="opacity" values="1;0.25;1" dur="1.2s" repeatCount="indefinite"/></circle>
+          <text x="42" y="32" fill="#ff3333" font-family="monospace" font-size="12" font-weight="bold">REC</text>
+          <text x="16" y="58" fill="#6b7280" font-family="monospace" font-size="8">LIVE FEED · NIGHT MODE</text>
+          <text x="464" y="32" text-anchor="end" fill="#00ff88" font-family="monospace" font-size="12" letter-spacing="1">CAM-04</text>
+          <text x="464" y="48" text-anchor="end" fill="#6b7280" font-family="monospace" font-size="8">1920×1080 · 30fps</text>
+
+                    <rect x="24" y="64" width="432" height="196" fill="#060810" stroke="#1a2535" stroke-width="1"/>
+          <rect x="24" y="64" width="432" height="196" fill="url(#cctvTint)"/>
+          <rect x="24" y="64" width="432" height="196" fill="url(#cctvScan)"/>
+          <rect x="24" y="64" width="432" height="196" fill="url(#cctvVignette)"/>
+          <rect x="24" y="64" width="432" height="196" filter="url(#cctvNoise)" opacity="0.5"/>
+
+                    <rect x="340" y="80" width="8" height="160" fill="#0f1520" opacity="0.8"/>
+          <rect x="356" y="90" width="8" height="150" fill="#0f1520" opacity="0.8"/>
+          <rect x="372" y="85" width="8" height="155" fill="#0f1520" opacity="0.8"/>
+          <rect x="388" y="95" width="8" height="145" fill="#0f1520" opacity="0.8"/>
+          <circle cx="344" cy="100" r="2" fill="#00ff88" opacity="0.5"><animate attributeName="opacity" values="0.3;1;0.3" dur="2s" repeatCount="indefinite"/></circle>
+          <circle cx="360" cy="110" r="2" fill="#00ff88" opacity="0.5"><animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite"/></circle>
+                    <rect x="300" y="72" width="56" height="180" fill="none" stroke="#2a3548" stroke-width="2"/>
+          <rect x="308" y="80" width="40" height="164" fill="rgba(0,229,255,0.03)" stroke="rgba(0,229,255,0.2)" stroke-width="1" stroke-dasharray="4 3"/>
+          <text x="328" y="250" text-anchor="middle" fill="#4a5568" font-family="monospace" font-size="7">SECURE DOOR</text>
+
+                    <line x1="32" y1="228" x2="448" y2="228" stroke="#1a2535" stroke-width="1"/>
+          <line x1="32" y1="229" x2="448" y2="235" stroke="rgba(0,255,136,0.08)" stroke-width="8"/>
+
+                    <g id="subject-auth">
+            <rect x="108" y="118" width="52" height="72" fill="none" stroke="#00ff88" stroke-width="1" stroke-dasharray="3 2" opacity="0.6"/>
+            <text x="134" y="114" text-anchor="middle" fill="#00ff88" font-family="monospace" font-size="7">SUBJ-A · AUTH</text>
+                        <ellipse cx="134" cy="138" rx="11" ry="12" fill="#1e2838" stroke="#3a4a5a" stroke-width="1"/>
+            <path d="M 122 152 Q 134 148 146 152 L 150 198 Q 134 202 118 198 Z" fill="#1e2838" stroke="#3a4a5a" stroke-width="1"/>
+                        <path d="M 122 158 L 112 172" stroke="#2a3548" stroke-width="3" stroke-linecap="round"/>
+            <path d="M 146 158 L 156 168" stroke="#2a3548" stroke-width="3" stroke-linecap="round"/>
+                        <path d="M 126 198 L 122 222" stroke="#2a3548" stroke-width="3" stroke-linecap="round"/>
+            <path d="M 142 198 L 146 222" stroke="#2a3548" stroke-width="3" stroke-linecap="round"/>
+                        <rect x="140" y="162" width="8" height="10" rx="1" fill="rgba(0,255,136,0.3)" stroke="#00ff88" stroke-width="0.5"/>
+          </g>
+
+                    <g id="subject-intruder">
+            <rect x="168" y="122" width="52" height="72" fill="none" stroke="#ff3333" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.85"/>
+            <text x="194" y="118" text-anchor="middle" fill="#ff3333" font-family="monospace" font-size="7">SUBJ-B · UNAUTH</text>
+            <ellipse cx="194" cy="142" rx="11" ry="12" fill="#1e2838" stroke="#ff3333" stroke-width="1" opacity="0.9"/>
+            <path d="M 182 156 Q 194 152 206 156 L 210 200 Q 194 204 178 200 Z" fill="#1e2838" stroke="#ff3333" stroke-width="1" opacity="0.9"/>
+            <path d="M 182 162 L 172 176" stroke="#2a3548" stroke-width="3" stroke-linecap="round"/>
+            <path d="M 206 162 L 214 174" stroke="#2a3548" stroke-width="3" stroke-linecap="round"/>
+            <path d="M 186 200 L 182 224" stroke="#2a3548" stroke-width="3" stroke-linecap="round"/>
+            <path d="M 202 200 L 206 224" stroke="#2a3548" stroke-width="3" stroke-linecap="round"/>
+          </g>
+
+                    <line x1="158" y1="175" x2="172" y2="175" stroke="#ff3333" stroke-width="1.5" stroke-dasharray="3 2" marker-end="url(#arrowRed)"/>
+          <text x="165" y="168" text-anchor="middle" fill="#ff3333" font-family="monospace" font-size="6">0.8m</text>
+
+                    <rect x="248" y="88" width="168" height="96" fill="rgba(255,51,51,0.08)" stroke="#ff3333" stroke-width="1.5"/>
+          <rect x="248" y="88" width="168" height="20" fill="rgba(255,51,51,0.2)"/>
+          <polygon points="258,98 262,104 254,104" fill="#ff3333"/>
+          <text x="268" y="102" fill="#ff3333" font-family="monospace" font-size="10" font-weight="bold">TAILGATING DETECTED</text>
+          <line x1="248" y1="108" x2="416" y2="108" stroke="rgba(255,51,51,0.4)" stroke-width="1"/>
+          <text x="256" y="124" fill="#ffaa00" font-family="monospace" font-size="9" font-weight="bold">UNAUTHORIZED ENTRY</text>
+          <text x="256" y="140" fill="#c8d0e0" font-family="monospace" font-size="8">Subject followed badge holder</text>
+          <text x="256" y="154" fill="#c8d0e0" font-family="monospace" font-size="8">Door hold: 4.2 sec · Zone: SR-02</text>
+          <text x="256" y="172" fill="#6b7280" font-family="monospace" font-size="7">AI Confidence: 94.7%</text>
+
+                    <g stroke="#ff3333" stroke-width="0.8" opacity="0.7">
+            <line x1="194" y1="128" x2="194" y2="148"/><line x1="184" y1="138" x2="204" y2="138"/>
+          </g>
+
+                    <rect x="24" y="64" width="432" height="3" fill="rgba(0,255,136,0.12)">
+            <animate attributeName="y" values="64;257;64" dur="4s" repeatCount="indefinite"/>
+          </rect>
+
+                    <text x="32" y="78" fill="rgba(0,229,255,0.7)" font-family="monospace" font-size="9">2026-06-24 23:37:14</text>
+
+                    <line x1="16" y1="268" x2="464" y2="268" stroke="rgba(0,255,136,0.2)" stroke-width="1"/>
+          <text x="24" y="286" fill="#00e5ff" font-family="monospace" font-size="11">2026-06-24  23:37:14</text>
+          <text x="456" y="286" text-anchor="end" fill="#6b7280" font-family="monospace" font-size="10">DATA CENTER — SR-02</text>
+        </svg>
+        <p style="font-size:0.75rem;color:var(--text-dim);margin-top:0.5rem">CCTV Evidence — CAM-04 · Data Center Server Room · 23:37:14</p></div>
+      <div class="card danger"><h3>Physical Security Breach Evidence</h3>
+        <p style="font-size:0.78rem;margin-bottom:0.5rem">CCTV footage confirmed tailgating into the Data Center server room at 11:37 PM. The suspect maintained prolonged unsupervised presence despite lacking authorized access privileges.</p>
+        <ul>
+        <li>Tailgating behind authorized personnel observed</li><li>Unauthorized floor access documented</li>
+        <li>Incomplete visitor documentation on record</li>
+      </ul></div>
+    </div>
+    <div class="task-grid fade-in">
+      <div class="task-card" data-task="TASK 1"><h4>Definition of Physical Security</h4><p>Physical security comprises the protective measures designed to safeguard personnel, hardware, software, networks, and data from physical actions and events that could cause serious loss or damage. It includes access control systems, surveillance (CCTV), perimeter barriers, environmental controls, and procedural controls governing entry to restricted areas. Physical security forms the outermost layer of defense in a defense-in-depth information security strategy.</p></div>
+      <div class="task-card" data-task="TASK 2"><h4>Physical Security Weaknesses Identified</h4><ul>
+        <li>Inadequate anti-tailgating controls — no mantraps, turnstiles, or escort verification</li><li>CCTV blind spots exploited — undetected prolonged presence in server room</li>
+        <li>No after-hours access monitoring — 11:37 PM entry not flagged in real time</li><li>Incomplete visitor documentation — missing visitor access logs</li>
+        <li>No badge-plus-PIN for high-security zones such as the Data Center</li><li>No security officer challenge procedure after business hours</li>
+      </ul></div>
+      <div class="task-card" data-task="TASK 3"><h4>How Tailgating Bypasses Access Control Systems</h4><p>Tailgating occurs when an unauthorized individual follows an authorized person through a controlled access point before the door closes. The system authenticates only the badge holder — it cannot detect a second person without physical barriers like mantraps, video analytics, or manned checkpoints.</p></div>
+      <div class="task-card" data-task="TASK 4"><h4>Why Physical Security Is Essential to Information Security</h4><p>Information security cannot be achieved through software controls alone. Physical access enables direct data copying, keylogger installation, and evidence destruction — undermining the CIA triad (Confidentiality, Integrity, Availability).</p></div>
+      <div class="task-card" data-task="TASK 5"><h4>Recommended Physical Access Controls</h4><ul>
+        <li>Deploy anti-tailgating mantraps or speed gates at Data Center entrances</li><li>Implement badge-plus-PIN or biometric MFA for Tier-1 restricted areas</li>
+        <li>Eliminate CCTV blind spots; add SOC real-time alerts</li><li>Enforce mandatory visitor pre-registration and digital sign-in kiosks</li>
+        <li>Establish after-hours access approval workflows</li>
+      </ul></div>
+      <div class="task-card" data-task="TASK 6"><h4>How CCTV Systems Support Security Investigations</h4><p>CCTV provides timestamped visual evidence, corroborates access logs, identifies tailgating, and establishes investigative timelines — critical when electronic logs are incomplete or deleted.</p></div>
+    </div>
+    <div class="info-box fade-in"><strong>Chapter 3 Reference</strong><p>Physical security is essential to implementing information security — without it, electronic controls can be bypassed through direct physical access to systems and data.</p></div>
+  </section>
+
+    <section id="phase2" class="section">
+    <div class="phase-banner fade-in"><div class="phase-label">PHASE 2</div><div><h3>Mobile Device and Data Handling Incident</h3><p>USB exfiltration, data leakage, and removable media controls</p></div></div>
+    <div class="task-grid fade-in">
+      <div class="task-card" data-task="TASK 1"><h4>Why Portable Storage Devices Create Security Risks</h4><p>Portable storage devices enable rapid, high-volume data transfer without network visibility. They can introduce malware, exfiltrate intellectual property, and circumvent DLP controls monitoring network egress.</p></div>
+      <div class="task-card" data-task="TASK 2"><h4>Risks Associated with Mobile and Portable Systems</h4><ul>
+        <li>Data exfiltration — large quantities of confidential records copied in minutes</li><li>Malware introduction — infected devices compromise workstations and networks</li>
+        <li>Loss or theft — unencrypted devices create breach notification obligations</li><li>Shadow IT — personal devices operate outside enterprise management</li>
+        <li>Bypass of network-based security controls including firewalls and DLP</li>
+      </ul></div>
+      <div class="task-card" data-task="TASK 3"><h4>Definition of Data Leakage</h4><p>Data leakage is the unauthorized transmission of sensitive, confidential, or regulated information from within an organization to an external destination or unauthorized recipient. Audit records confirm intentional leakage in this case.</p></div>
+      <div class="task-card" data-task="TASK 4"><h4>How Removable Media Bypasses Traditional Security Controls</h4><p>Network-centric controls monitor data in transit across network boundaries. Removable media operates on the local USB bus, transferring data without traversing monitored network paths.</p></div>
+      <div class="task-card" data-task="TASK 5"><h4>Recommended Policies for External Storage Devices</h4><ul>
+        <li>Prohibit unauthorized personal storage devices on all university-managed systems</li><li>Require AES-256 encryption for all approved removable media</li>
+        <li>Mandate written authorization for temporary USB exceptions</li><li>Define clear consequences for policy violations</li>
+      </ul></div>
+      <div class="task-card" data-task="TASK 6"><h4>Technical Controls to Reduce Removable Media Risk</h4><ul>
+        <li>Endpoint DLP agents to detect and block confidential file transfers</li><li>USB port lockdown via Group Policy (allow-list approved devices only)</li>
+        <li>File access auditing on sensitive repositories</li><li>SIEM correlation rules alerting on bulk file copy events</li>
+      </ul></div>
+    </div>
+  </section>
+
+    <section id="phase3" class="section">
+    <div class="phase-banner fade-in"><div class="phase-label">PHASE 3</div><div><h3>Personnel Security Investigation</h3><p>Chapter 4 — Security and Personnel</p></div></div>
+    <div class="info-box danger fade-in"><strong>PoLP Violation in This Case</strong><p>Administrator rights, physical badges, and access to confidential repositories remained active 14 days after resignation — far beyond any legitimate business need.</p></div>
+    <div class="task-grid fade-in">
+      <div class="task-card" data-task="TASK 1"><h4>How Personnel Security Supports Information Security</h4><p>Personnel security ensures that individuals granted access to organizational assets are trustworthy, appropriately authorized, and properly managed throughout the employment lifecycle. It encompasses background screening, security awareness training, role-based access provisioning, and timely deprovisioning upon separation. Personnel security failures directly enable insider threats — the most difficult attacks to detect because insiders possess legitimate credentials and institutional knowledge.</p></div>
+      <div class="task-card" data-task="TASK 2"><h4>Principle of Least Privilege</h4><p>The Principle of Least Privilege (PoLP) states that users, processes, and systems should be granted only the minimum access rights necessary to perform their assigned job functions — no more. Administrator rights, physical access to server rooms, and access to HR or Registrar records should be limited to roles with documented business need. Violation of PoLP in this incident allowed the suspect to retain excessive privileges long after employment ended.</p></div>
+      <div class="task-card" data-task="TASK 3"><h4>Security Failures During Employee Separation</h4><ul>
+        <li>Access privileges remained active two weeks after resignation — no timely account deactivation</li><li>Administrator rights were never revoked during offboarding</li>
+        <li>Physical access cards remained functional — badge not deactivated at resignation</li><li>University-issued devices (laptop, mobile phone) were not recovered or wiped</li>
+        <li>No exit interview security checklist was completed or enforced</li><li>HR and IT offboarding workflows were not synchronized — critical gap in separation procedures</li>
+      </ul></div>
+      <div class="task-card" data-task="TASK 4"><h4>Why Account Deactivation Is Critical After Termination</h4><p>Delayed account deactivation creates an extended window of opportunity for disgruntled or malicious departing employees to access systems, exfiltrate data, sabotage infrastructure, or sell credentials. Industry best practice mandates same-day deactivation of all logical and physical access upon termination or resignation effective date. The two-week delay in this case directly enabled repeated after-hours facility entries and sustained data theft.</p></div>
+      <div class="task-card" data-task="TASK 5"><h4>Risks Created by Excessive Privileges</h4><ul>
+        <li>Unrestricted access to confidential student, faculty, and research records</li><li>Ability to delete or alter audit logs and system event records</li>
+        <li>Installation of unauthorized software and connection of external devices</li><li>Lateral movement across systems beyond job scope</li>
+        <li>Difficulty detecting malicious activity masked as legitimate administrative actions</li>
+      </ul></div>
+      <div class="task-card" data-task="TASK 6"><h4>Recommended Personnel Security Offboarding Procedures</h4><ul>
+        <li>Automated HR-to-IT termination trigger deactivating all accounts within 1 hour of separation</li><li>Physical badge collection and immediate deactivation at resignation submission</li>
+        <li>Mandatory exit checklist signed by HR, IT Security, Facilities, and department head</li><li>Recovery and forensic imaging of all university-issued devices before data wipe</li>
+        <li>Access review and privilege recertification conducted quarterly for all privileged accounts</li><li>Post-termination monitoring for 30 days on any shared credentials the employee accessed</li>
+      </ul></div>
+    </div>
+  </section>
+
+    <section id="phase4" class="section">
+    <div class="phase-banner fade-in"><div class="phase-label">PHASE 4</div><div><h3>Security Management and Maintenance Review</h3><p>Chapter 4 — Information Security Maintenance</p></div></div>
+    <p class="fade-in" style="font-size:0.82rem;margin-bottom:1.25rem;max-width:900px">Further investigation revealed that security policies had not been reviewed in three years, vulnerability assessments were rarely conducted, employee security awareness training was outdated, and no recent security audits had been completed. These organizational failures created the conditions that allowed the insider attack to succeed and remain undetected for 14 days.</p>
+    <div class="info-box blue fade-in"><strong>Security Lifecycle (Chapter 4)</strong><p>Planning → Risk Assessment → Vulnerability Assessment → Remediation → Continuous Monitoring → back to Planning. This cycle was broken at multiple points in this incident.</p></div>
+    <div class="lifecycle fade-in">
+      <span class="lc-step broken">Planning (stale 3yr)</span><span class="lc-arrow">→</span>
+      <span class="lc-step broken">Risk Assessment</span><span class="lc-arrow">→</span>
+      <span class="lc-step broken">Vuln Assessment</span><span class="lc-arrow">→</span>
+      <span class="lc-step broken">Remediation</span><span class="lc-arrow">→</span>
+      <span class="lc-step broken">Monitoring</span><span class="lc-arrow">↩</span>
+    </div>
+    <div class="task-grid fade-in">
+      <div class="task-card" data-task="TASK 1"><h4>Why Information Security Requires Continuous Maintenance</h4><p>Information security is not a one-time implementation — it is an ongoing program requiring regular review, testing, and adaptation. Threat landscapes evolve, personnel change, technology is upgraded, and policies become outdated. Without continuous maintenance, security controls degrade, gaps accumulate, and organizations develop a false sense of security. This incident demonstrates the consequences of a three-year policy review gap and absent vulnerability management.</p></div>
+      <div class="task-card" data-task="TASK 2"><h4>Definition of Vulnerability Assessment</h4><p>A vulnerability assessment is a systematic process of identifying, quantifying, and prioritizing security weaknesses in an organization's information systems, networks, applications, and physical infrastructure. It differs from penetration testing in that it focuses on discovering and cataloging vulnerabilities rather than actively exploiting them. Regular vulnerability assessments are a foundational component of risk management and compliance frameworks.</p></div>
+      <div class="task-card" data-task="TASK 3"><h4>Relationship Between Planning, Risk Assessment, Vulnerability Assessment, and Remediation</h4><p>Security management follows a cyclical relationship: Security Planning establishes goals, policies, and resource allocation based on organizational objectives. Risk Assessment identifies and evaluates threats, vulnerabilities, and potential impacts to prioritize protection efforts. Vulnerability Assessment provides technical and procedural evidence of specific weaknesses requiring attention. Remediation implements corrective controls — patches, policy updates, training, or architectural changes — to reduce risk to acceptable levels. Continuous monitoring feeds findings back into planning, completing the security lifecycle.</p></div>
+      <div class="task-card" data-task="TASK 4"><h4>Organizational Failures That Contributed to the Incident</h4><ul>
+        <li>Security policies not reviewed in three years — controls no longer matched current threats</li><li>Vulnerability assessments rarely conducted — physical and logical weaknesses undetected</li>
+        <li>Outdated employee security awareness training — staff not trained on tailgating and USB risks</li><li>No recent security audits — separation procedures and access recertification never verified</li>
+        <li>Missing integration between HR, IT, Facilities, and Security during offboarding</li><li>No continuous monitoring or anomaly detection for after-hours access patterns</li>
+      </ul></div>
+      <div class="task-card" data-task="TASK 5"><h4>Recommended Security Management Improvements</h4><ul>
+        <li>Establish annual policy review cycle with board-level security governance committee</li><li>Implement quarterly vulnerability assessments covering physical, network, and application layers</li>
+        <li>Deploy annual third-party security audits with published remediation timelines</li><li>Mandate role-based security awareness training with annual refresher and phishing simulations</li>
+        <li>Adopt a formal incident response plan tested through tabletop exercises twice yearly</li>
+      </ul></div>
+      <div class="task-card" data-task="TASK 6"><h4>How Continuous Monitoring Strengthens Security Programs</h4><p>Continuous monitoring provides real-time or near-real-time visibility into security events — access anomalies, failed authentication attempts, bulk data transfers, CCTV alerts, and configuration changes. It enables rapid detection and response, reducing dwell time between breach and discovery. In this case, continuous monitoring of after-hours badge usage and USB connection events could have detected the incident days or weeks earlier, limiting data exposure.</p></div>
+    </div>
+  </section>
+
+    <section id="phase5" class="section">
+    <div class="phase-banner fade-in"><div class="phase-label">PHASE 5</div><div><h3>Digital Forensics Investigation Report</h3><p>Evidence preservation for possible legal action</p></div></div>
+    <div class="evidence-panel fade-in">
+      <svg class="theme-illustration forensics-terminal" viewBox="0 0 400 280" xmlns="http://www.w3.org/2000/svg" aria-label="Forensic Terminal">
+        <rect width="400" height="280" fill="#020204" stroke="#00ff88" stroke-width="2"/>
+        <rect x="0" y="0" width="400" height="28" fill="#0d0d18"/>
+        <circle cx="16" cy="14" r="5" fill="#ff3333"/><circle cx="32" cy="14" r="5" fill="#ffaa00"/><circle cx="48" cy="14" r="5" fill="#00ff88"/>
+        <text x="64" y="18" fill="#6b7280" font-family="monospace" font-size="11">forensics@usiu-case02 — root</text>
+        <text x="16" y="52" fill="#00ff88" font-family="monospace" font-size="11">$ dc3dd if=/dev/sdb of=case02_image.dd hash=sha256</text>
+        <text x="16" y="72" fill="#c8d0e0" font-family="monospace" font-size="10">  [OK] Write-blocker engaged — evidence preserved</text>
+        <text x="16" y="92" fill="#c8d0e0" font-family="monospace" font-size="10">  [OK] SHA-256: a3f8...9c2d — hash verified</text>
+        <text x="16" y="118" fill="#00e5ff" font-family="monospace" font-size="11">$ reg query HKLM\SYSTEM\CurrentControlSet\Enum\USBSTOR</text>
+        <text x="16" y="138" fill="#ffaa00" font-family="monospace" font-size="10">  [WARN] 6 USB mount events post-resignation</text>
+        <text x="16" y="158" fill="#c8d0e0" font-family="monospace" font-size="10">  Device: SanDisk Ultra — S/N: 4C531001...</text>
+        <text x="16" y="184" fill="#00e5ff" font-family="monospace" font-size="11">$ photorec --carve /case02/deleted/</text>
+        <text x="16" y="204" fill="#00ff88" font-family="monospace" font-size="10">  [OK] 47 documents recovered</text>
+        <text x="16" y="224" fill="#ff3333" font-family="monospace" font-size="10">  [ERR] Security.evtx — deletion confirmed (T-1 02:00)</text>
+        <text x="16" y="252" fill="#00ff88" font-family="monospace" font-size="11">$ chain_of_custody --init█</text>
+        <rect x="8" y="36" width="384" height="1" fill="rgba(0,255,136,0.2)"/>
+      </svg>
+      <div class="card ok">
+        <h3>Forensic Examination Summary</h3>
+        <ul>
+          <li>Forensic imaging completed — SHA-256 hash documented</li>
+          <li>47 deleted documents recovered</li>
+          <li>USBSTOR registry: 6 USB connections post-resignation</li>
+          <li>Browser history: 'bulk file copy' and 'clear event logs' searches</li>
+          <li>Security.evtx deletion confirmed via carving</li>
+          <li>Chain of custody established June 25, 2026 — 09:35 AM</li>
+        </ul>
+      </div>
+    </div>
+    <div class="evidence-panel fade-in" style="margin-top:1rem">
+      <div>
+        <div class="forensic-phases">
+          <div class="fp-step"><div class="fp-num">1</div><span>Identification</span></div>
+          <div class="fp-step"><div class="fp-num">2</div><span>Preservation</span></div>
+          <div class="fp-step"><div class="fp-num">3</div><span>Collection</span></div>
+          <div class="fp-step"><div class="fp-num">4</div><span>Examination</span></div>
+          <div class="fp-step"><div class="fp-num">5</div><span>Reporting</span></div>
+        </div>
+        <div class="terminal"><div class="terminal-header"><span class="terminal-dot r"></span><span class="terminal-dot y"></span><span class="terminal-dot g"></span><span style="font-size:0.65rem;color:var(--text-dim);margin-left:0.5rem">forensics@usiu-case02 ~ </span></div><div id="terminalBody"></div></div>
+      </div>
+    </div>
+    <div class="task-grid fade-in">
+      <div class="task-card" data-task="TASK 1"><h4>Definition of Digital Forensics</h4><p>Digital forensics is the application of scientific investigation techniques to collect, preserve, analyze, and present digital evidence from computers, mobile devices, networks, and storage media in a manner that is legally admissible. It follows strict methodological standards to ensure evidence integrity and reproducibility of findings.</p></div>
+      <div class="task-card" data-task="TASK 2"><h4>Importance of Digital Evidence</h4><p>Digital evidence provides objective, timestamped records of user actions that may be unavailable through witness testimony or physical evidence alone. It can prove unauthorized file access, data exfiltration, log tampering, and account misuse. Properly collected digital evidence supports disciplinary proceedings, civil litigation, regulatory compliance actions, and criminal prosecution. In Operation Insider Whack-A-Mole, recovered USB logs and deleted documents directly linked the suspect to intentional data theft.</p></div>
+      <div class="task-card" data-task="TASK 3"><h4>Five Phases of the Digital Forensics Process</h4><ul>
+        <li>Identification — Recognize potential evidence sources (workstation, USB logs, CCTV DVR, access control database)</li><li>Preservation — Create forensic images using write-blockers; maintain chain of custody; document system state</li>
+        <li>Collection — Acquire data from identified sources without altering original evidence</li><li>Examination and Analysis — Recover deleted files, parse event logs, correlate timelines, identify artifacts</li>
+        <li>Reporting — Document findings, methodologies, and conclusions in a formal report suitable for legal review</li>
+      </ul></div>
+      <div class="task-card" data-task="TASK 4"><h4>Why Evidence Preservation Is Critical</h4><p>Digital evidence is volatile and easily altered. Booting a suspect workstation, opening files, or running antivirus scans can modify timestamps and destroy recoverable deleted data. Forensic preservation using write-blocking hardware, bit-for-bit disk imaging, and cryptographic hashing (SHA-256) ensures evidence remains in its original state and any subsequent changes are detectable. In this case, immediate seizure and imaging at 09:30 AM preserved artifacts the suspect had attempted to delete at approximately 2:00 AM.</p></div>
+      <div class="task-card" data-task="TASK 5"><h4>Chain of Custody</h4><p>Chain of custody is the chronological documentation recording the seizure, custody, control, transfer, analysis, and disposition of evidence. Each handler logs date, time, location, and purpose of access. An unbroken chain of custody is required to establish evidence admissibility in legal proceedings and to defend against claims of tampering.</p></div>
+      <div class="task-card" data-task="TASK 6"><h4>Possible Digital Evidence Sources in This Case</h4><ul>
+        <li>Suspect workstation (recovered) — deleted documents, browser history, USB connection records (HIGH)</li>
+        <li>USB device connection logs — serial numbers, mount timestamps, file transfer events (HIGH)</li>
+        <li>Windows Event Logs / SIEM — login events, privilege escalation, file access auditing (HIGH)</li>
+        <li>Access control system database — badge swipe records, after-hours entries (HIGH)</li>
+        <li>CCTV DVR storage — video footage of tailgating and server room presence (HIGH)</li>
+        <li>Network flow logs — data transfer volumes, internal system connections (MEDIUM)</li>
+        <li>Email and collaboration platforms — communications regarding resignation, data requests (MEDIUM)</li>
+        <li>HR separation records — resignation date, offboarding checklist status (MEDIUM)</li>
+      </ul></div>
+      <div class="task-card" data-task="TASK 7"><h4>How Forensic Findings Support Disciplinary or Legal Proceedings</h4><p>Recovered deleted documents and USB transfer logs establish unauthorized access to confidential records. Browser history and account activity logs demonstrate deliberate actions beyond job scope. Correlation of physical access timestamps with digital file copy events creates a cohesive narrative of insider data theft. Hash-verified forensic images and documented chain of custody satisfy evidentiary standards for university disciplinary hearings, employment litigation, and potential criminal charges under applicable data protection and computer misuse statutes.</p></div>
+    </div>
+    <div class="subsection-title fade-in">Forensic Examination Findings</div>
+    <div class="card danger fade-in"><ul>
+      <li>Forensic imaging completed on suspect workstation — SHA-256 hash documented</li>
+      <li>Carved and recovered 47 deleted documents from Faculty Records and Registrar repositories</li>
+      <li>Browser history recovery revealed searches for 'bulk file copy' and 'clear event logs'</li>
+      <li>USBSTOR registry keys confirm personal USB device connected on 6 separate occasions post-resignation</li>
+      <li>Windows Security Event ID 4663 entries show mass file read operations between 11:15 PM and 1:40 AM</li>
+      <li>Evidence of deliberate deletion of Security.evtx and application-specific audit logs</li>
+    </ul></div>
+    <div class="table-wrap fade-in"><table>
+      <thead><tr><th>Evidence Source</th><th>Potential Artifacts</th><th>Forensic Value</th></tr></thead>
+      <tbody>
+        <tr><td>Suspect workstation (recovered)</td><td>Deleted documents, browser history, USB connection records</td><td class="sev-critical">HIGH</td></tr>
+        <tr><td>USB device connection logs</td><td>Device serial numbers, mount timestamps, file transfer events</td><td class="sev-critical">HIGH</td></tr>
+        <tr><td>Windows Event Logs / SIEM</td><td>Login events, privilege escalation, file access auditing</td><td class="sev-critical">HIGH</td></tr>
+        <tr><td>Access control system database</td><td>Badge swipe records, after-hours entries, door hold events</td><td class="sev-critical">HIGH</td></tr>
+        <tr><td>CCTV DVR storage</td><td>Video footage of tailgating and server room presence</td><td class="sev-critical">HIGH</td></tr>
+        <tr><td>Network flow logs</td><td>Data transfer volumes, internal system connections</td><td class="sev-high">MEDIUM</td></tr>
+        <tr><td>Email and collaboration platforms</td><td>Communications regarding resignation, data requests</td><td class="sev-high">MEDIUM</td></tr>
+        <tr><td>HR separation records</td><td>Resignation date, offboarding checklist status</td><td class="sev-high">MEDIUM</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+    <section id="final-report" class="section">
+    <div class="section-header fade-in">
+      <div class="section-tag">Final Task · Consolidated Security Investigation Report</div>
+      <h2>Final Investigation Report</h2>
+      <p>Timeline, security failure analysis, digital forensics analysis, impact assessment, improvement plan, and recommendations.</p>
+    </div>
+
+    <div class="subsection-title fade-in">1. Security Failure Analysis</div>
+    <div class="card-grid fade-in">
+      <div class="card danger"><h3>Physical Security Failures</h3><ul>
+        <li>Tailgating enabled unrestricted entry to Data Center and server room</li><li>CCTV blind spots and lack of real-time monitoring delayed detection</li>
+        <li>No after-hours access challenge or approval workflow</li><li>Missing visitor logs undermined accountability</li>
+      </ul></div>
+      <div class="card warn"><h3>Personnel Security Failures</h3><ul>
+        <li>Two-week delay in account and badge deactivation after resignation</li><li>Administrator privileges never revoked — violation of Least Privilege</li>
+        <li>University devices not recovered; no exit security checklist completed</li><li>HR-IT-Facilities offboarding workflow breakdown</li>
+      </ul></div>
+      <div class="card info"><h3>Security Management Failures</h3><ul>
+        <li>Three-year policy review gap; outdated awareness training</li><li>No vulnerability assessments or security audits conducted</li>
+        <li>Absence of endpoint DLP and USB port controls</li><li>No continuous monitoring for anomalous after-hours activity patterns</li>
+      </ul></div>
+    </div>
+
+    <div class="subsection-title fade-in">2. Digital Forensics Analysis</div>
+    <p class="fade-in" style="font-size:0.82rem;margin-bottom:1rem">Primary evidence was recovered from the suspect's workstation (UNIV-WS-4471), USBSTOR registry keys, Windows Security Event Logs, access control database exports, and CCTV DVR footage from the Data Center.</p>
+    <div class="two-col fade-in">
+      <div class="card ok"><h3>Forensic Procedures Applied</h3><ul>
+        <li>Immediate workstation seizure with power-off to prevent further alteration</li><li>Bit-for-bit forensic imaging using hardware write-blocker</li>
+        <li>SHA-256 hash verification of forensic image integrity</li><li>Registry analysis for USB device connection history (USBSTOR keys)</li>
+        <li>File carving and recovery of 47 deleted documents</li><li>Chain of custody documentation from seizure through analysis</li>
+      </ul></div>
+      <div class="card danger"><h3>Investigative Findings</h3><ul>
+        <li>Confirmed 6 USB exfiltration events post-resignation across a 14-day window</li><li>Mass file read operations (Event ID 4663) between 11:15 PM and 1:40 AM on T-1 day</li>
+        <li>Deliberate deletion of Security.evtx and browser history at approximately 2:00 AM</li><li>Browser searches indicate premeditation: 'bulk file copy' and 'clear event logs'</li>
+        <li>Physical access timestamps correlate with digital file copy events — cohesive insider theft narrative</li>
+      </ul></div>
+    </div>
+
+    <div class="subsection-title fade-in">3. Impact Analysis</div>
+    <div class="card-grid fade-in" style="margin-bottom:1.5rem">
+      <div class="card warn"><h3>Operational Impact</h3><p>Compromise of Registrar, HR, Faculty Records, and Research systems; potential service disruption during remediation; loss of trust in access controls across all five affected facilities. Security teams must re-validate access for all privileged accounts university-wide.</p></div>
+      <div class="card warn"><h3>Financial Consequences</h3><p>Forensic investigation costs, system hardening expenditures, potential regulatory fines, litigation and legal defense costs, and credit monitoring services if PII is confirmed exposed. Estimated preliminary exposure exceeds $500,000 in direct and indirect costs.</p></div>
+      <div class="card danger"><h3>Reputational Damage</h3><p>Erosion of stakeholder confidence among students, faculty, research partners, and donors. Negative media coverage risk. Potential impact on research partnerships, grant applications, and student enrollment perception.</p></div>
+      <div class="card danger"><h3>Legal Implications</h3><p>Potential violations of FERPA (student records), state privacy laws, and computer misuse statutes. Civil liability from affected individuals. University legal counsel has initiated review of notification obligations and disciplinary proceedings.</p></div>
+      <div class="card danger"><h3>Privacy Concerns</h3><p>Unauthorized access to FERPA-protected student records, employee HR files, and faculty personnel data. Duty to notify affected individuals is under active assessment. Privacy impact classified as CRITICAL.</p></div>
+    </div>
+    <div class="table-wrap fade-in"><table>
+      <thead><tr><th>Category</th><th>Assessment</th><th>Severity</th></tr></thead>
+      <tbody>
+        <tr><td>Operational</td><td>5 facilities compromised; access control trust eroded</td><td class="sev-high">HIGH</td></tr>
+        <tr><td>Financial</td><td>Forensics, remediation, fines, litigation, monitoring</td><td class="sev-high">HIGH</td></tr>
+        <tr><td>Reputational</td><td>Stakeholder confidence; media and partnership risk</td><td class="sev-high">HIGH</td></tr>
+        <tr><td>Legal</td><td>FERPA, privacy laws, computer misuse, civil liability</td><td class="sev-high">HIGH</td></tr>
+        <tr><td>Privacy</td><td>Student, HR, faculty data — notification required</td><td class="sev-critical">CRITICAL</td></tr>
+      </tbody>
+    </table></div>
+
+    <div class="subsection-title fade-in">4. Security Improvement Plan</div>
+    <div class="card-grid fade-in">
+      <div class="card ok"><h3>Physical Security Improvements</h3><ul><li>Install mantraps at all Tier-1 facility entrances within 90 days</li><li>Remediate all CCTV blind spots; integrate with SOC alerting platform</li><li>Implement after-hours access approval with automated security notifications</li></ul></div>
+      <div class="card info"><h3>Personnel Security Improvements</h3><ul><li>Deploy automated same-day deprovisioning triggered by HR termination events</li><li>Enforce quarterly privileged access recertification</li><li>Mandate comprehensive exit interview security checklist for all separations</li></ul></div>
+      <div class="card warn"><h3>Security Maintenance Strategies</h3><ul><li>Annual policy review cycle; quarterly vulnerability assessments</li><li>Biannual third-party security audits with published remediation SLAs</li><li>Monthly security metrics reporting to university governance board</li></ul></div>
+      <div class="card purple"><h3>Forensic Readiness Recommendations</h3><ul><li>Maintain forensic imaging tools, write-blockers, and evidence storage vault</li><li>Train incident responders on chain of custody and evidence handling procedures</li><li>Pre-negotiate retainer with certified digital forensics vendor for surge capacity</li><li>Document and test incident response playbooks including evidence preservation steps</li></ul></div>
+    </div>
+
+    <div class="subsection-title fade-in">5. Cybersecurity and Security Management Recommendations</div>
+    <div class="rec-list fade-in">
+      <div class="rec-item"><div class="rec-num">1</div><p><strong>Implement Defense-in-Depth:</strong> Layer physical, network, endpoint, and personnel controls so no single failure enables full compromise.</p></div>
+      <div class="rec-item"><div class="rec-num">2</div><p><strong>Deploy Endpoint DLP and USB Control:</strong> Block unauthorized removable media; alert on bulk confidential file transfers.</p></div>
+      <div class="rec-item"><div class="rec-num">3</div><p><strong>Establish Security Operations Center (SOC) Monitoring:</strong> Correlate physical access, logical access, and data transfer events in real time.</p></div>
+      <div class="rec-item"><div class="rec-num">4</div><p><strong>Integrate HR-IT-Facilities Offboarding Automation:</strong> Same-day deactivation of all logical and physical credentials upon separation.</p></div>
+      <div class="rec-item"><div class="rec-num">5</div><p><strong>Adopt Continuous Security Lifecycle Management:</strong> Annual policy reviews, quarterly vulnerability assessments, biannual audits, and ongoing awareness training.</p></div>
+      <div class="rec-item"><div class="rec-num">6</div><p><strong>Enhance Physical Access Controls:</strong> Mantraps, multi-factor entry authentication, and CCTV analytics for tailgating detection.</p></div>
+      <div class="rec-item"><div class="rec-num">7</div><p><strong>Develop Forensic Readiness Program:</strong> Pre-position tools, trained personnel, and legal protocols for rapid evidence preservation.</p></div>
+    </div>
+  </section>
+
+    <section id="assessment" class="section">
+    <div class="section-header fade-in">
+      <div class="section-tag">Deliverable · University Security Assessment Report</div>
+      <h2>University Security Assessment Report</h2>
+      <p>The University Security Assessment and Digital Forensics Team conducted a comprehensive post-incident assessment of security controls across all affected areas. The assessment evaluated physical security, personnel security, technical controls, and security governance. Overall security posture is rated <strong style="color:var(--neon-red)">HIGH RISK</strong> pending remediation.</p>
+    </div>
+    <div class="table-wrap fade-in"><table>
+      <thead><tr><th>Domain</th><th>Rating</th><th>Key Finding</th></tr></thead>
+      <tbody>
+        <tr><td>Physical Security</td><td class="rating-fail">FAIL</td><td>No anti-tailgating controls; CCTV blind spots; single-factor access to Data Center</td></tr>
+        <tr><td>Personnel Security</td><td class="rating-fail">FAIL</td><td>14-day offboarding gap; PoLP violated; no exit security checklist</td></tr>
+        <tr><td>Technical Controls</td><td class="rating-fail">FAIL</td><td>No endpoint DLP; unrestricted USB ports; no SIEM correlation rules</td></tr>
+        <tr><td>Security Governance</td><td class="rating-fail">FAIL</td><td>Policies stale 3+ years; no vulnerability program; no security audits</td></tr>
+        <tr><td>Forensic Readiness</td><td class="rating-fail">FAIL</td><td>No pre-positioned tools; chain of custody not pre-documented in IR plan</td></tr>
+        <tr><td>Security Awareness</td><td class="rating-fail">FAIL</td><td>Training outdated; staff not educated on tailgating or USB risks</td></tr>
+      </tbody>
+    </table></div>
+    <div class="tabs fade-in" data-panels="assess">
+      <button class="tab-btn active" data-tab="physical">Physical</button>
+      <button class="tab-btn" data-tab="personnel">Personnel</button>
+      <button class="tab-btn" data-tab="technical">Technical</button>
+      <button class="tab-btn" data-tab="governance">Governance</button>
+    </div>
+    <div class="tab-panel active fade-in" data-tab-group="assess" data-tab="physical"><div class="card danger"><h3>Physical Security Assessment</h3><ul><li>Tier-1 facilities lack mantraps, turnstiles, or escort verification at restricted entry points</li><li>CCTV coverage gaps in Data Center corridors and server room approach paths</li><li>After-hours access events not monitored or alerted to security operations</li></ul></div></div>
+    <div class="tab-panel fade-in" data-tab-group="assess" data-tab="personnel"><div class="card danger"><h3>Personnel Security Assessment</h3><ul><li>No automated integration between HR separation events and IT account deactivation</li><li>Privileged access recertification not performed within past 12 months</li><li>University device inventory and recovery process inadequate at separation</li></ul></div></div>
+    <div class="tab-panel fade-in" data-tab-group="assess" data-tab="technical"><div class="card warn"><h3>Technical Controls Assessment</h3><ul><li>Endpoint DLP not deployed on any managed workstation</li><li>USB ports unrestricted — personal devices connected without detection or blocking</li><li>Audit log retention and tamper-protection insufficient on critical systems</li></ul></div></div>
+    <div class="tab-panel fade-in" data-tab-group="assess" data-tab="governance"><div class="card warn"><h3>Governance Assessment</h3><ul><li>Security Governance Committee does not exist or does not meet regularly</li><li>No formal risk register or vulnerability tracking system maintained</li><li>Incident response plan exists but has not been tested in the past 24 months</li></ul></div></div>
+  </section>
+
+    <section id="casefile" class="section">
+    <div class="section-header fade-in">
+      <div class="section-tag">Deliverable · Forensic Case File</div>
+      <h2>Forensic Case File</h2>
+      <p>Evidence inventory and chain of custody — Legal hold ACTIVE.</p>
+    </div>
+    <div class="two-col fade-in casefile-layout">
+      <div class="casefile-visual-wrap">
+        <svg class="theme-illustration casefile-dossier" viewBox="0 0 360 440" xmlns="http://www.w3.org/2000/svg" aria-label="Forensic Case File Dossier">
+          <defs>
+            <linearGradient id="cfBg" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#0d0d18"/>
+              <stop offset="100%" stop-color="#080810"/>
+            </linearGradient>
+            <linearGradient id="cfTab" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#12121f"/>
+              <stop offset="100%" stop-color="#0a0a12"/>
+            </linearGradient>
+            <filter id="cfGlow"><feGaussianBlur stdDeviation="1.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+            <pattern id="cfGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+              <path d="M 20 0 L 0 0 0 20" fill="none" stroke="rgba(0,255,136,0.06)" stroke-width="0.5"/>
+            </pattern>
+          </defs>
+
+                    <rect x="8" y="48" width="344" height="384" rx="2" fill="url(#cfBg)" stroke="#00ff88" stroke-width="2" filter="url(#cfGlow)"/>
+          <rect x="8" y="48" width="344" height="384" fill="url(#cfGrid)" opacity="0.5"/>
+                    <path d="M 24 48 L 24 20 L 140 20 L 156 48 Z" fill="url(#cfTab)" stroke="#00ff88" stroke-width="1.5"/>
+          <text x="80" y="38" text-anchor="middle" fill="#00ff88" font-family="monospace" font-size="10" letter-spacing="1">FORENSIC DOSSIER</text>
+
+                    <rect x="20" y="58" width="320" height="36" fill="rgba(0,255,136,0.08)" stroke="#00ff88" stroke-width="1"/>
+          <text x="32" y="74" fill="#00e5ff" font-family="monospace" font-size="9">FILE REF:</text>
+          <text x="32" y="88" fill="#fff" font-family="monospace" font-size="11" font-weight="bold">CASE FILE #02</text>
+          <text x="200" y="74" fill="#6b7280" font-family="monospace" font-size="8">OPERATION</text>
+          <text x="200" y="88" fill="#ff2d95" font-family="monospace" font-size="9">INSIDER WHACK-A-MOLE</text>
+
+                    <rect x="20" y="102" width="320" height="22" fill="rgba(255,51,51,0.15)" stroke="#ff3333" stroke-width="1"/>
+          <circle cx="34" cy="113" r="4" fill="#ff3333"><animate attributeName="opacity" values="1;0.4;1" dur="2s" repeatCount="indefinite"/></circle>
+          <text x="46" y="117" fill="#ff3333" font-family="monospace" font-size="10" font-weight="bold">LEGAL HOLD — ACTIVE · DO NOT ALTER</text>
+
+                    <text x="32" y="142" fill="#00ff88" font-family="monospace" font-size="9" letter-spacing="2">EVIDENCE INVENTORY</text>
+          <line x1="20" y1="148" x2="340" y2="148" stroke="rgba(0,255,136,0.3)" stroke-width="1"/>
+
+                    <g transform="translate(24, 158)">
+            <rect width="312" height="44" fill="rgba(0,229,255,0.04)" stroke="rgba(0,229,255,0.35)" stroke-width="1" rx="1"/>
+            <rect x="8" y="8" width="28" height="28" fill="#0a0a12" stroke="#00e5ff" stroke-width="1"/>
+            <rect x="12" y="14" width="20" height="12" fill="none" stroke="#00e5ff" stroke-width="1"/>
+            <line x1="14" y1="28" x2="30" y2="28" stroke="#00e5ff" stroke-width="1"/>
+            <text x="46" y="20" fill="#00e5ff" font-family="monospace" font-size="8">EVIDENCE #1</text>
+            <text x="46" y="34" fill="#c8d0e0" font-family="monospace" font-size="9">Dell Latitude UNIV-WS-4471</text>
+            <text x="250" y="28" fill="#00ff88" font-family="monospace" font-size="8">SEIZED</text>
+          </g>
+
+                    <g transform="translate(24, 210)">
+            <rect width="312" height="44" fill="rgba(0,255,136,0.04)" stroke="rgba(0,255,136,0.35)" stroke-width="1" rx="1"/>
+            <rect x="8" y="10" width="28" height="24" fill="#0a0a12" stroke="#00ff88" stroke-width="1" rx="2"/>
+            <rect x="30" y="16" width="6" height="12" fill="#00ff88" opacity="0.6"/>
+            <text x="46" y="20" fill="#00ff88" font-family="monospace" font-size="8">EVIDENCE #2</text>
+            <text x="46" y="34" fill="#c8d0e0" font-family="monospace" font-size="9">USBSTOR Registry Logs</text>
+            <text x="250" y="28" fill="#ffaa00" font-family="monospace" font-size="8">6 EVENTS</text>
+          </g>
+
+                    <g transform="translate(24, 262)">
+            <rect width="312" height="44" fill="rgba(255,45,149,0.04)" stroke="rgba(255,45,149,0.35)" stroke-width="1" rx="1"/>
+            <circle cx="22" cy="22" r="12" fill="none" stroke="#ff2d95" stroke-width="1"/>
+            <circle cx="22" cy="22" r="5" fill="#ff2d95" opacity="0.5"/>
+            <line x1="22" y1="34" x2="22" y2="40" stroke="#ff2d95" stroke-width="1.5"/>
+            <text x="46" y="20" fill="#ff2d95" font-family="monospace" font-size="8">EVIDENCE #3</text>
+            <text x="46" y="34" fill="#c8d0e0" font-family="monospace" font-size="9">CCTV DVR — 72hr Window</text>
+            <text x="250" y="28" fill="#ff2d95" font-family="monospace" font-size="8">CAM-04</text>
+          </g>
+
+                    <g transform="translate(24, 314)">
+            <rect width="312" height="44" fill="rgba(0,229,255,0.04)" stroke="rgba(0,229,255,0.35)" stroke-width="1" rx="1"/>
+            <ellipse cx="22" cy="22" rx="14" ry="10" fill="none" stroke="#00e5ff" stroke-width="1"/>
+            <line x1="14" y1="22" x2="30" y2="22" stroke="#00e5ff" stroke-width="1"/>
+            <line x1="22" y1="14" x2="22" y2="30" stroke="#00e5ff" stroke-width="1"/>
+            <text x="46" y="20" fill="#00e5ff" font-family="monospace" font-size="8">EVIDENCE #4</text>
+            <text x="46" y="34" fill="#c8d0e0" font-family="monospace" font-size="9">Access Control Database</text>
+            <text x="250" y="28" fill="#6b7280" font-family="monospace" font-size="8">T-14→T-0</text>
+          </g>
+
+                    <rect x="20" y="368" width="320" height="52" fill="rgba(0,0,0,0.4)" stroke="rgba(0,255,136,0.25)" stroke-width="1"/>
+          <text x="32" y="384" fill="#6b7280" font-family="monospace" font-size="8">CHAIN OF CUSTODY</text>
+          <text x="32" y="400" fill="#00ff88" font-family="monospace" font-size="9">Transfer #001 · Initiated 06/25 09:35</text>
+          <text x="32" y="414" fill="#c8d0e0" font-family="monospace" font-size="8">Handler: Analyst Chen · Hash: SHA-256</text>
+                    <g transform="translate(230, 376)">
+            <rect width="100" height="36" fill="#050508" stroke="#00ff88" stroke-width="0.5"/>
+            <rect x="4" y="4" width="2" height="24" fill="#00ff88"/><rect x="8" y="4" width="1" height="24" fill="#00ff88"/>
+            <rect x="12" y="4" width="3" height="24" fill="#00ff88"/><rect x="18" y="4" width="1" height="24" fill="#00ff88"/>
+            <rect x="22" y="4" width="2" height="24" fill="#00ff88"/><rect x="28" y="4" width="1" height="24" fill="#00ff88"/>
+            <rect x="32" y="4" width="4" height="24" fill="#00ff88"/><rect x="40" y="4" width="1" height="24" fill="#00ff88"/>
+            <rect x="44" y="4" width="2" height="24" fill="#00ff88"/><rect x="50" y="4" width="3" height="24" fill="#00ff88"/>
+            <rect x="56" y="4" width="1" height="24" fill="#00ff88"/><rect x="60" y="4" width="2" height="24" fill="#00ff88"/>
+            <rect x="66" y="4" width="1" height="24" fill="#00ff88"/><rect x="70" y="4" width="3" height="24" fill="#00ff88"/>
+            <rect x="76" y="4" width="2" height="24" fill="#00ff88"/><rect x="82" y="4" width="1" height="24" fill="#00ff88"/>
+            <rect x="86" y="4" width="4" height="24" fill="#00ff88"/><rect x="94" y="4" width="2" height="24" fill="#00ff88"/>
+            <text x="50" y="34" text-anchor="middle" fill="#6b7280" font-family="monospace" font-size="6">CF-02-062526</text>
+          </g>
+
+
+                    <g transform="translate(280, 158)">
+            <rect width="52" height="18" fill="rgba(255,170,0,0.15)" stroke="#ffaa00" stroke-width="0.5"/>
+            <text x="26" y="12" text-anchor="middle" fill="#ffaa00" font-family="monospace" font-size="7">+ LOGS #5</text>
+          </g>
+
+                    <circle cx="24" cy="424" r="3" fill="#00ff88" opacity="0.6"/>
+          <circle cx="336" cy="424" r="3" fill="#00ff88" opacity="0.6"/>
+          <text x="180" y="438" text-anchor="middle" fill="#6b7280" font-family="monospace" font-size="7" opacity="0.7">UNAUTHORIZED ACCESS PROHIBITED</text>
+        </svg>
+        <p class="casefile-caption">Forensic Case Dossier — Evidence Inventory &amp; Chain of Custody</p>
+      </div>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Field</th><th>Record</th></tr></thead>
+        <tbody>
+          <tr><td>Case Number</td><td>CASE FILE #02 — Operation Insider Whack-A-Mole</td></tr>
+          <tr><td>Evidence #1</td><td>Dell Latitude UNIV-WS-4471 — Seized 09:30 AM</td></tr>
+          <tr><td>Evidence #2</td><td>USB connection logs — workstation registry</td></tr>
+          <tr><td>Evidence #3</td><td>CCTV DVR footage — 72-hour window</td></tr>
+          <tr><td>Evidence #4</td><td>Access control database — T-14 to T-0</td></tr>
+          <tr><td>Evidence #5</td><td>Windows Security Event Log fragments</td></tr>
+          <tr><td>Legal Hold</td><td class="status-active">ACTIVE — preserve all related evidence</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+    <div class="subsection-title fade-in">Evidence Handling Log</div>
+    <div class="table-wrap fade-in"><table>
+      <thead><tr><th>Date/Time</th><th>Action</th><th>Handler</th></tr></thead>
+      <tbody>
+        <tr><td class="td-when">06/25 09:30</td><td>Workstation seized — evidence bag sealed</td><td>Officer Martinez</td></tr>
+        <tr><td class="td-when">06/25 09:35</td><td>Chain of custody initiated — Transfer #001</td><td>Analyst Chen</td></tr>
+        <tr><td class="td-when">06/25 10:15</td><td>Bit-for-bit forensic image — hash recorded</td><td>Analyst Chen</td></tr>
+        <tr><td class="td-when">06/25 11:00</td><td>USBSTOR registry artifact extraction</td><td>Analyst Chen</td></tr>
+        <tr><td class="td-when">06/25 13:30</td><td>Deleted file carving — 47 documents recovered</td><td>Analyst Chen</td></tr>
+        <tr><td class="td-when">06/25 15:00</td><td>CCTV footage secured from DVR</td><td>Officer Martinez</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+    <section id="audit" class="section">
+    <div class="section-header fade-in">
+      <div class="section-tag">Deliverable · Security Audit Presentation</div>
+      <h2>Security Audit Presentation</h2>
+      <p>Executive briefing for university leadership and Board of Trustees — 9 slides.</p>
+    </div>
+    <div class="slide-deck fade-in">
+      <div class="slide-viewer" id="slideViewer"></div>
+      <div class="slide-nav">
+        <button id="slidePrev">← Prev</button>
+        <div id="slideNav" style="display:flex;gap:0.35rem;flex-wrap:wrap"></div>
+        <button id="slideNext">Next →</button>
+        <span class="slide-counter" id="slideCounter">1 / 9</span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <svg class="theme-illustration end-banner" viewBox="0 0 480 60" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <line x1="0" y1="30" x2="160" y2="30" stroke="#00ff88" stroke-width="1" opacity="0.4"/>
+    <line x1="320" y1="30" x2="480" y2="30" stroke="#00ff88" stroke-width="1" opacity="0.4"/>
+    <text x="240" y="26" text-anchor="middle" fill="#00ff88" font-family="monospace" font-size="11" letter-spacing="3">END OF REPORT</text>
+    <text x="240" y="44" text-anchor="middle" fill="#6b7280" font-family="monospace" font-size="9">CASE FILE #02 · ARCHIVED</text>
+  </svg>
+
+  <div class="investigator-team fade-in">
+    <div class="investigator-team-header">
+      <span class="section-tag">Investigation Team</span>
+      <h3>Security Investigation Personnel</h3>
+    </div>
+    <div class="investigator-cards">
+      <div class="investigator-card">
+        <svg class="investigator-avatar" viewBox="0 0 140 160" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="avBg1" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#120d1a"/><stop offset="100%" stop-color="#0a0812"/>
+            </linearGradient>
+            <radialGradient id="avCheek1" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#ff8fab" stop-opacity="0.45"/><stop offset="100%" stop-color="#ff8fab" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <rect width="140" height="160" fill="url(#avBg1)" rx="8"/>
+          <rect x="8" y="8" width="124" height="144" rx="6" fill="none" stroke="#00ff88" stroke-width="1.5" opacity="0.7"/>
+          <circle cx="118" cy="18" r="3" fill="#ff8fab"><animate attributeName="opacity" values="1;0.4;1" dur="2s" repeatCount="indefinite"/></circle>
+          <text x="70" y="22" text-anchor="middle" fill="#ff8fab" font-family="monospace" font-size="7">♡ PB</text>
+          <ellipse cx="70" cy="88" rx="42" ry="44" fill="rgba(0,255,136,0.06)"/>
+          <path d="M 38 52 Q 36 30 52 22 Q 70 14 88 22 Q 104 30 102 52 Q 100 38 70 36 Q 40 38 38 52 Z" fill="#3a2848"/>
+          <path d="M 34 54 Q 28 72 30 92 Q 32 108 38 118 L 42 110 Q 38 90 40 68 Q 42 56 46 50 Z" fill="#3a2848"/>
+          <path d="M 106 54 Q 112 72 110 92 Q 108 108 102 118 L 98 110 Q 102 90 100 68 Q 98 56 94 50 Z" fill="#3a2848"/>
+          <path d="M 92 48 Q 108 56 112 88 Q 114 108 108 124 L 104 120 Q 110 96 106 72 Q 102 54 94 46 Z" fill="#3a2848"/>
+          <ellipse cx="108" cy="118" rx="8" ry="14" fill="#00ff88" opacity="0.5"/>
+          <ellipse cx="70" cy="78" rx="24" ry="27" fill="#f4c4b0"/>
+          <ellipse cx="70" cy="80" rx="22" ry="24" fill="#f9d5c8"/>
+          <circle cx="54" cy="86" r="7" fill="url(#avCheek1)"/>
+          <circle cx="86" cy="86" r="7" fill="url(#avCheek1)"/>
+          <ellipse cx="58" cy="76" rx="7" ry="9" fill="#fff"/>
+          <ellipse cx="82" cy="76" rx="7" ry="9" fill="#fff"/>
+          <ellipse cx="59" cy="77" rx="5" ry="7" fill="#6b4a7a"/>
+          <ellipse cx="83" cy="77" rx="5" ry="7" fill="#6b4a7a"/>
+          <circle cx="61" cy="74" r="2" fill="#fff"/>
+          <circle cx="85" cy="74" r="2" fill="#fff"/>
+          <circle cx="57" cy="79" r="1" fill="#fff" opacity="0.7"/>
+          <circle cx="81" cy="79" r="1" fill="#fff" opacity="0.7"/>
+          <path d="M 66 88 Q 70 92 74 88" fill="none" stroke="#d4848a" stroke-width="1.2" stroke-linecap="round"/>
+          <path d="M 52 62 L 56 58 L 60 62" fill="#00ff88" opacity="0.8"/>
+          <path d="M 48 98 Q 70 108 92 98 L 94 132 Q 70 138 46 132 Z" fill="#1a1428" stroke="#00ff88" stroke-width="1"/>
+          <path d="M 58 100 L 70 112 L 82 100" fill="none" stroke="#00e5ff" stroke-width="1" opacity="0.6"/>
+          <circle cx="70" cy="118" r="4" fill="none" stroke="#ff8fab" stroke-width="1"/>
+          <text x="70" y="120" text-anchor="middle" fill="#ff8fab" font-size="5">♡</text>
+          <rect x="46" y="138" width="48" height="16" rx="4" fill="#0a0a12" stroke="#00ff88" stroke-width="1"/>
+          <text x="70" y="150" text-anchor="middle" fill="#00ff88" font-family="monospace" font-size="10" font-weight="bold">PIA</text>
+        </svg>
+        <div class="investigator-info">
+          <span class="investigator-role">Lead Security Analyst</span>
+          <h4>Pia B. Pendergat</h4>
+        </div>
+      </div>
+      <div class="investigator-card">
+        <svg class="investigator-avatar" viewBox="0 0 140 160" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="avBg2" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#1a0d14"/><stop offset="100%" stop-color="#0a0810"/>
+            </linearGradient>
+            <radialGradient id="avCheek2" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#ff8fab" stop-opacity="0.45"/><stop offset="100%" stop-color="#ff8fab" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <rect width="140" height="160" fill="url(#avBg2)" rx="8"/>
+          <rect x="8" y="8" width="124" height="144" rx="6" fill="none" stroke="#ff2d95" stroke-width="1.5" opacity="0.7"/>
+          <circle cx="118" cy="18" r="3" fill="#ff8fab"><animate attributeName="opacity" values="1;0.4;1" dur="2s" repeatCount="indefinite"/></circle>
+          <text x="70" y="22" text-anchor="middle" fill="#ff8fab" font-family="monospace" font-size="7">♡ AD</text>
+          <ellipse cx="70" cy="88" rx="42" ry="44" fill="rgba(255,45,149,0.06)"/>
+          <path d="M 40 50 Q 38 28 54 20 Q 70 12 86 20 Q 102 28 100 50 Q 98 40 70 38 Q 42 40 40 50 Z" fill="#4a3058"/>
+          <rect x="52" y="42" width="36" height="12" rx="6" fill="#4a3058"/>
+          <ellipse cx="38" cy="62" rx="10" ry="14" fill="#4a3058"/>
+          <ellipse cx="102" cy="62" rx="10" ry="14" fill="#4a3058"/>
+          <path d="M 30 64 Q 22 80 24 100 Q 26 112 32 118" fill="none" stroke="#4a3058" stroke-width="8" stroke-linecap="round"/>
+          <path d="M 110 64 Q 118 80 116 100 Q 114 112 108 118" fill="none" stroke="#4a3058" stroke-width="8" stroke-linecap="round"/>
+          <ellipse cx="30" cy="118" rx="7" ry="9" fill="#ff2d95" opacity="0.7"/>
+          <ellipse cx="110" cy="118" rx="7" ry="9" fill="#ff2d95" opacity="0.7"/>
+          <path d="M 62 24 L 70 18 L 78 24 L 76 28 L 64 28 Z" fill="#ff2d95" opacity="0.85"/>
+          <ellipse cx="70" cy="78" rx="24" ry="27" fill="#f4c4b0"/>
+          <ellipse cx="70" cy="80" rx="22" ry="24" fill="#f9d5c8"/>
+          <circle cx="54" cy="86" r="7" fill="url(#avCheek2)"/>
+          <circle cx="86" cy="86" r="7" fill="url(#avCheek2)"/>
+          <ellipse cx="58" cy="76" rx="7" ry="9" fill="#fff"/>
+          <ellipse cx="82" cy="76" rx="7" ry="9" fill="#fff"/>
+          <ellipse cx="59" cy="77" rx="5" ry="7" fill="#7a4a6a"/>
+          <ellipse cx="83" cy="77" rx="5" ry="7" fill="#7a4a6a"/>
+          <circle cx="61" cy="74" r="2" fill="#fff"/>
+          <circle cx="85" cy="74" r="2" fill="#fff"/>
+          <circle cx="57" cy="79" r="1" fill="#fff" opacity="0.7"/>
+          <circle cx="81" cy="79" r="1" fill="#fff" opacity="0.7"/>
+          <path d="M 66 88 Q 70 92 74 88" fill="none" stroke="#d4848a" stroke-width="1.2" stroke-linecap="round"/>
+          <ellipse cx="70" cy="70" rx="20" ry="8" fill="none" stroke="#00e5ff" stroke-width="1" opacity="0.5"/>
+          <path d="M 48 98 Q 70 108 92 98 L 94 132 Q 70 138 46 132 Z" fill="#1a1420" stroke="#ff2d95" stroke-width="1"/>
+          <circle cx="88" cy="114" r="6" fill="none" stroke="#00e5ff" stroke-width="1"/>
+          <line x1="93" y1="119" x2="98" y2="124" stroke="#00e5ff" stroke-width="1.2"/>
+          <rect x="46" y="138" width="48" height="16" rx="4" fill="#0a0a12" stroke="#ff2d95" stroke-width="1"/>
+          <text x="70" y="150" text-anchor="middle" fill="#ff2d95" font-family="monospace" font-size="10" font-weight="bold">AVREY</text>
+        </svg>
+        <div class="investigator-info">
+          <span class="investigator-role">Digital Forensics Analyst</span>
+          <h4>Avrey Doreen C. Abarro</h4>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <p>University Security Investigation Unit (USIU) · Information Assurance &amp; Security II</p>
+  <p>CASE FILE #02: Operation Insider Whack-A-Mole · June 25, 2026</p>
+  <p style="margin-top:0.5rem;font-size:0.72rem;color:var(--text-dim)">Content based on CASE_FILE_02_Operation_Insider_Whack-A-Mole_Security_Investigation_Report_COMPLETE.docx</p>
+  <p style="margin-top:0.75rem;font-size:0.7rem">Unauthorized disclosure, copying, or distribution is strictly prohibited.</p>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
